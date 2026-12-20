@@ -47,7 +47,7 @@ function render(filtro = "") {
     const seta = document.createElement("span");
     seta.className = "seta";
     seta.setAttribute("aria-hidden", "true");
-    seta.textContent = "→";
+    seta.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
     a.append(texto, seta);
     li.appendChild(a);

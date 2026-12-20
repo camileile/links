@@ -3,8 +3,7 @@
 // (o mais recente fica em cima).
 
 const PERFIL = {
-  usuario: "devbycami",
-  bio: "Design & dev. Criando experiências digitais reais.",
+  bio: "Design & dev. Os links dos projetos que posto no Insta.",
   instagram: "https://www.instagram.com/devbycami/",
   github: "https://github.com/camileile",
 };

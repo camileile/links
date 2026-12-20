@@ -4,47 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#110b22">
-  <title>devbycami · links</title>
-  <meta name="description" content="Design & dev. Os links dos projetos que posto no Instagram.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><circle cx='24' cy='24' r='24' fill='%23110b22'/><polygon points='24,8 28.2,19.9 40.7,20.2 30.7,27.8 34.3,39.8 24,32.7 13.7,39.8 17.3,27.8 7.3,20.2 19.8,19.9' fill='%23c0a1fd'/></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <title>devbycam · links</title>
+  <meta name="description" content="Programação, IA e design sem enrolação. Os links dos projetos que posto no Instagram.">
+  <link rel="icon" href="assets/logos/estrela-lilas.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fontes/Lexend-Variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- fundo: brilhos e estrelas da marca -->
-  <div class="fundo" aria-hidden="true">
-    <svg class="estrela-gigante" viewBox="0 0 100 100"><use href="#estrela"/></svg>
-    <svg class="brilho b1" viewBox="0 0 100 100"><use href="#estrela"/></svg>
-    <svg class="brilho b2" viewBox="0 0 100 100"><use href="#estrela"/></svg>
-    <svg class="brilho b3" viewBox="0 0 100 100"><use href="#estrela"/></svg>
-  </div>
-
-  <svg width="0" height="0" style="position:absolute">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="estrela" viewBox="0 0 100 100">
-      <polygon points="50,4 61,36.5 95.3,37.2 68,58 77.8,91 50,71.5 22.2,91 32,58 4.7,37.2 39,36.5" fill="currentColor"/>
+      <polygon fill="currentColor" points="50.00,2.00 61.76,35.82 97.55,36.55 69.02,58.18 79.39,92.45 50.00,72.00 20.61,92.45 30.98,58.18 2.45,36.55 38.24,35.82"/>
     </symbol>
   </svg>
 
+  <div class="fundo" aria-hidden="true">
+    <svg class="estrela-gigante"><use href="#estrela"/></svg>
+  </div>
+
   <main>
+    <p class="rotulo topo"><svg><use href="#estrela"/></svg> devbycam · links</p>
+
     <header>
-      <div class="logo" role="img" aria-label="Logo dc">
-        <span>d</span><svg class="logo-estrela" viewBox="0 0 100 100"><use href="#estrela"/></svg><span>c</span>
-      </div>
-      <h1 class="marca">devbycam<span class="i-estrela">ı<svg viewBox="0 0 100 100"><use href="#estrela"/></svg></span></h1>
+      <img class="marca" src="assets/logos/devbycam-horizontal-branco.svg" alt="devbycam" width="2560" height="492">
+      <h1 class="titulo">Programação, IA e design <mark>sem enrolação.</mark></h1>
       <p class="bio" id="bio"></p>
     </header>
 
-    <p class="rotulo">// projetos</p>
+    <p class="rotulo"><svg><use href="#estrela"/></svg> projetos</p>
 
     <input type="search" id="busca" placeholder="buscar projeto…" aria-label="Buscar projeto">
     <ul class="links" id="links"></ul>
     <p class="vazio" id="vazio" hidden>nenhum projeto encontrado.</p>
 
     <footer>
-      <a class="pilula" id="insta" target="_blank" rel="noopener">instagram <span>→</span></a>
-      <a class="pilula" id="github" target="_blank" rel="noopener">github <span>→</span></a>
+      <img class="dc" src="assets/logos/dc-simbolo-branco.svg" alt="dc" width="2147" height="1615">
+      <nav>
+        <a class="pilula" id="insta" target="_blank" rel="noopener">instagram</a>
+        <a class="pilula" id="github" target="_blank" rel="noopener">github</a>
+      </nav>
     </footer>
   </main>
 

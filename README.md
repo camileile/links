@@ -1,6 +1,6 @@
-# devbycami · links
+# devbycam · links
 
-Página de links da bio do Instagram [@devbycami](https://www.instagram.com/devbycami/), com a identidade visual da marca.
+Página de links da bio do Instagram [@devbycami](https://www.instagram.com/devbycami/), com a identidade visual da marca (logos e fontes em `assets/`, vindos do kit da marca).
 
 ## Como adicionar um projeto
 
