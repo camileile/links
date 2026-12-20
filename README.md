@@ -1,6 +1,6 @@
-# Links
+# devbycami · links
 
-Página simples pra bio do Instagram, com os links dos projetos que posto.
+Página de links da bio do Instagram [@devbycami](https://www.instagram.com/devbycami/), com a identidade visual da marca.
 
 ## Como adicionar um projeto
 
@@ -11,8 +11,7 @@ Abra `links.js` e cole um bloco novo no topo da lista `PROJETOS`:
   titulo: "Nome do projeto",
   descricao: "Uma frase curta",
   url: "https://...",
-  emoji: "🚀",
-  data: "2026-12",
+  tag: "web app",
 },
 ```
 

@@ -3,26 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Links dos projetos</title>
-  <meta name="description" content="Links dos projetos que posto no Instagram">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔗</text></svg>">
+  <meta name="theme-color" content="#110b22">
+  <title>devbycami · links</title>
+  <meta name="description" content="Design & dev. Os links dos projetos que posto no Instagram.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><circle cx='24' cy='24' r='24' fill='%23110b22'/><polygon points='24,8 28.2,19.9 40.7,20.2 30.7,27.8 34.3,39.8 24,32.7 13.7,39.8 17.3,27.8 7.3,20.2 19.8,19.9' fill='%23c0a1fd'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- fundo: brilhos e estrelas da marca -->
+  <div class="fundo" aria-hidden="true">
+    <svg class="estrela-gigante" viewBox="0 0 100 100"><use href="#estrela"/></svg>
+    <svg class="brilho b1" viewBox="0 0 100 100"><use href="#estrela"/></svg>
+    <svg class="brilho b2" viewBox="0 0 100 100"><use href="#estrela"/></svg>
+    <svg class="brilho b3" viewBox="0 0 100 100"><use href="#estrela"/></svg>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="estrela" viewBox="0 0 100 100">
+      <polygon points="50,4 61,36.5 95.3,37.2 68,58 77.8,91 50,71.5 22.2,91 32,58 4.7,37.2 39,36.5" fill="currentColor"/>
+    </symbol>
+  </svg>
+
   <main>
     <header>
-      <div class="avatar" id="avatar"></div>
-      <h1 id="nome"></h1>
+      <div class="logo" role="img" aria-label="Logo dc">
+        <span>d</span><svg class="logo-estrela" viewBox="0 0 100 100"><use href="#estrela"/></svg><span>c</span>
+      </div>
+      <h1 class="marca">devbycam<span class="i-estrela">ı<svg viewBox="0 0 100 100"><use href="#estrela"/></svg></span></h1>
       <p class="bio" id="bio"></p>
     </header>
 
-    <input type="search" id="busca" placeholder="Buscar projeto…" aria-label="Buscar projeto">
+    <p class="rotulo">// projetos</p>
 
+    <input type="search" id="busca" placeholder="buscar projeto…" aria-label="Buscar projeto">
     <ul class="links" id="links"></ul>
-    <p class="vazio" id="vazio" hidden>Nenhum projeto encontrado.</p>
+    <p class="vazio" id="vazio" hidden>nenhum projeto encontrado.</p>
 
     <footer>
-      <a id="insta" target="_blank" rel="noopener">Instagram</a>
+      <a class="pilula" id="insta" target="_blank" rel="noopener">instagram <span>→</span></a>
+      <a class="pilula" id="github" target="_blank" rel="noopener">github <span>→</span></a>
     </footer>
   </main>
 

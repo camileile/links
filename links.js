@@ -3,32 +3,23 @@
 // (o mais recente fica em cima).
 
 const PERFIL = {
-  nome: "Seu Nome",
-  bio: "Os links dos projetos que posto no Insta ✨",
-  instagram: "https://instagram.com/seu_usuario",
-  avatar: "", // link de uma foto (opcional). Vazio = mostra a inicial do nome
+  usuario: "devbycami",
+  bio: "Design & dev. Criando experiências digitais reais.",
+  instagram: "https://www.instagram.com/devbycami/",
+  github: "https://github.com/camileile",
 };
 
 const PROJETOS = [
   {
-    titulo: "Projeto mais recente",
-    descricao: "Uma frase curta sobre o projeto",
-    url: "https://exemplo.com",
-    emoji: "🚀",
-    data: "2026-12",
+    titulo: "Lumen",
+    descricao: "De onde vem o que você lê? Nota de confiabilidade pra sites e notícias.",
+    url: "https://lumen-ecru.vercel.app",
+    tag: "web app · IA", // etiqueta pequena em cima do título
   },
   {
-    titulo: "Outro projeto",
-    descricao: "Repositório no GitHub",
-    url: "https://github.com/",
-    emoji: "💻",
-    data: "2026-11",
-  },
-  {
-    titulo: "Mais um",
-    descricao: "",
-    url: "https://exemplo.com",
-    emoji: "🎨",
-    data: "2026-10",
+    titulo: "Pulldown",
+    descricao: "Cola o link. Puxa o arquivo. Vídeo público em MP4 ou MP3.",
+    url: "https://pulldown-wine.vercel.app",
+    tag: "web app",
   },
 ];
