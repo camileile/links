@@ -145,7 +145,7 @@ footer {
   border-top: 1px solid var(--borda);
 }
 .dc { width: 52px; height: auto; }
-footer nav { display: flex; gap: 8px; }
+footer nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 .pilula {
   font-family: var(--mono); font-weight: 600;
   font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase;
@@ -158,6 +158,11 @@ footer nav { display: flex; gap: 8px; }
 
 @media (min-width: 420px) {
   .titulo { font-size: 2.4rem; }
+}
+
+@media (max-width: 419px) {
+  footer { flex-direction: column; gap: 18px; }
+  footer nav { justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {

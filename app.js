@@ -4,6 +4,7 @@ const $ = (id) => document.getElementById(id);
 $("bio").textContent = PERFIL.bio;
 $("insta").href = PERFIL.instagram;
 $("github").href = PERFIL.github;
+$("linkedin").href = PERFIL.linkedin;
 
 // Links
 function render(filtro = "") {

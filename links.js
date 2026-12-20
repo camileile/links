@@ -6,6 +6,7 @@ const PERFIL = {
   bio: "Design & dev. Os links dos projetos que posto no Insta.",
   instagram: "https://www.instagram.com/devbycami/",
   github: "https://github.com/camileile",
+  linkedin: "https://www.linkedin.com/in/camile-lima-536696344/",
 };
 
 const PROJETOS = [
