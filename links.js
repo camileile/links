@@ -11,6 +11,12 @@ const PERFIL = {
 
 const PROJETOS = [
   {
+    titulo: "devbycami OS",
+    descricao: "Meu portfólio em forma de sistema operacional. Entra, clica e fuça.",
+    url: "https://devbycami.dev",
+    tag: "meu site · portfólio",
+  },
+  {
     titulo: "Lumen",
     descricao: "De onde vem o que você lê? Nota de confiabilidade pra sites e notícias.",
     url: "https://lumen-ecru.vercel.app",

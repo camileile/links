@@ -59,7 +59,7 @@ function render(filtro = "") {
 }
 
 // A busca só aparece quando a lista começa a ficar grande
-if (PROJETOS.length < 6) $("busca").hidden = true;
+if (PROJETOS.length < 7) $("busca").hidden = true;
 $("busca").addEventListener("input", (e) => render(e.target.value));
 
 render();
